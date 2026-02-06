@@ -1,0 +1,7 @@
+{
+  "name": "HémoGuide AI - CDSS TEG",
+  "description": "Système de support à la décision clinique (CDSS) pour l'analyse des résultats de Thromboélastographie (TEG/VET) et recommandations transfusionnelles basées sur l'IA.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
